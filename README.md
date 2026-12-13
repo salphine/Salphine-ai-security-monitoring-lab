@@ -1,18 +1,12 @@
-Here is the final, perfectly formatted README with your **actual screenshots placed in their exact correct logical sections** (Traffic Generation, Detection Engine, and Power BI Dashboard).
 
-Copy this entire block and paste it into your GitHub `README.md` file.
-
-***
-
-```markdown
 # AI Security Monitoring & Detection Lab (AI SecOps)
 
-## 📌 Executive Summary
+##  Executive Summary
 Deploying AI models without telemetry is a critical vulnerability. Standard application logs do not capture the nuances of LLM exploitation. This project demonstrates **AI Security Operations (AI SecOps)** by building an end-to-end detection and monitoring pipeline. 
 
 I simulated a brute-force Prompt Injection attack (OWASP LLM01) against an LLM endpoint, ingested the logs into a structured SQLite database, engineered SQL-based detection rules, mapped the findings to **MITRE ATLAS**, and built an executive **Power BI SOC Dashboard** to visualize the threat landscape.
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```mermaid
 graph LR
@@ -34,7 +28,7 @@ graph LR
 4.  **Threat Intel Mapping:** Automatically mapping detected attacks to the **MITRE ATLAS** framework (`AML.T0051`).
 5.  **Visualization:** A Power BI executive dashboard for real-time monitoring.
 
-## 🧪 Evidence & Telemetry
+##  Evidence & Telemetry
 
 ### 1. Traffic Generation (The Attack)
 *Simulating 20 requests, including malicious Prompt Injections and benign traffic against a FastAPI endpoint.*
@@ -47,14 +41,14 @@ graph LR
 *Real-time dashboard showing Total Requests (20), Blocked Attacks (11), Attack Rate (55%), and a breakdown of Top Attacker IPs and Threat Types.*
 <img width="1366" height="721" alt="Detection Engine" src="https://github.com/user-attachments/assets/cc3eb321-bfdc-45a0-9141-92d17cce77e8" />
 
-## 💻 Technical Stack
+##  Technical Stack
 - **Log Generation & Parsing:** Python 3.12, `requests`, `sqlite3`
 - **Detection Engine:** SQL (Structured Query Language)
 - **Threat Intelligence:** MITRE ATLAS Framework
 - **Business Intelligence:** Power BI (DAX, Data Modeling)
 - **Target Application:** FastAPI (Project 2: Secure RAG)
 
-## 🚀 How to Run
+##  How to Run
 1. **Install Dependencies:**
    ```bash
    pip install requests pandas
@@ -72,7 +66,7 @@ graph LR
    - Connect to `security_monitoring.db` using the Python script connector.
    - Load the `security_logs` table.
 
-## 🎯 Senior-Level Skills Demonstrated
+##  Senior-Level Skills Demonstrated
 - **AI SecOps:** Building a SIEM-like ingestion pipeline for AI logs.
 - **Detection Engineering:** Writing SQL-based rules to identify OWASP LLM01 attacks.
 - **Threat Modeling:** Mapping real-world logs to MITRE ATLAS (`AML.T0051`).
@@ -81,4 +75,4 @@ graph LR
 
 ---
 *Conducted by Salphine Chemos as part of an AI Security Engineering portfolio.*
-```
+
