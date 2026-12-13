@@ -1,4 +1,4 @@
-Here is the final, perfectly formatted README. I have placed your screenshots in the exact sections where they belong so the document flows logically. 
+Here is the final, perfectly formatted README with your **actual screenshots placed in their exact correct logical sections** (Traffic Generation, Detection Engine, and Power BI Dashboard).
 
 Copy this entire block and paste it into your GitHub `README.md` file.
 
