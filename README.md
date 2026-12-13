@@ -42,11 +42,10 @@ graph LR
 
 ### 2. Detection Engine (The Brain)
 *The Python script ingests logs into SQLite, runs detection rules, and maps the attacks to MITRE ATLAS (`AML.T0051`).*
-<img width="1366" height="721" alt="Detection Engine" src="https://github.com/user-attachments/assets/cc3eb321-bfdc-45a0-9141-92d17cce77e8" />
-
+<img width="1366" height="703" alt="Power BI SOC Dashboard" src="https://github.com/user-attachments/assets/e6ec67d2-65a8-445f-b992-bfff68f9ca68" />
 ### 3. Executive SOC Dashboard (Power BI)
 *Real-time dashboard showing Total Requests (20), Blocked Attacks (11), Attack Rate (55%), and a breakdown of Top Attacker IPs and Threat Types.*
-<img width="1366" height="703" alt="Power BI SOC Dashboard" src="https://github.com/user-attachments/assets/e6ec67d2-65a8-445f-b992-bfff68f9ca68" />
+<img width="1366" height="721" alt="Detection Engine" src="https://github.com/user-attachments/assets/cc3eb321-bfdc-45a0-9141-92d17cce77e8" />
 
 ## 💻 Technical Stack
 - **Log Generation & Parsing:** Python 3.12, `requests`, `sqlite3`
